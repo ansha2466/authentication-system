@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "email": "john@example.com",
+      "password": "password123",
+      "fullName": "John Doe",
+      "avatar": "",
+      "createdAt": "2026-11-30T00:00:00.000Z",
+      "isVerified": true
+    },
+    {
+      "username": "ansha_anu",
+      "email": "ansha.kp@gmail.com",
+      "password": "ansha2466",
+      "fullName": "Ansha",
+      "id": "SYeQ3ekYtdM"
+    },
+    {
+      "username": "richumon",
+      "email": "richu@gmail.com",
+      "password": "richu2004",
+      "fullName": "richu",
+      "id": "xOe318Xrdrc"
+    },
+    {
+      "username": "Richu",
+      "email": "razwin_bob@gmail.com",
+      "password": "razwin2004",
+      "fullName": "Riza razwin",
+      "id": "AqY0FbXBT2U"
+    },
+    {
+      "username": "anuu",
+      "email": "anu@gmail.com",
+      "password": "anu123",
+      "fullName": "anu",
+      "id": "yJVKxZmWefE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
